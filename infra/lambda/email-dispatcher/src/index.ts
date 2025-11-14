@@ -1,0 +1,1 @@
+export const handler = async () => { console.log('email dispatcher'); };

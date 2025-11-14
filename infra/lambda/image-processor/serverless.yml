@@ -1,0 +1,7 @@
+service: image-processor
+provider:
+  name: aws
+  runtime: nodejs20.x
+functions:
+  process:
+    handler: src/index.handler

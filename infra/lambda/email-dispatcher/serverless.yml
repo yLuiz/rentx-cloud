@@ -1,0 +1,7 @@
+service: email-dispatcher
+provider:
+  name: aws
+  runtime: nodejs20.x
+functions:
+  send:
+    handler: src/index.handler
