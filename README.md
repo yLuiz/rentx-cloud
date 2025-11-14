@@ -9,7 +9,7 @@ S3, Lambda, SQS)**, **Docker**, **WebSockets**, **OAuth2**,
 # 📌 Visão Geral
 
 O **RentX Cloud** é um sistema simples de aluguel de itens entre
-usuários - porém altamente completo tecnicamente.\
+usuários, porém altamente completo tecnicamente.\
 O usuário pode autenticar via Google/Github, cadastrar itens com foto,
 solicitar aluguel, aprovar/rejeitar pedidos e acompanhar tudo **em tempo
 real**.
@@ -24,6 +24,9 @@ O projeto foi projetado para demonstrar habilidades avançadas:
 -   Containers e deploy com Docker
 -   Pipeline CI/CD
 -   Logs, versionamento e boas práticas
+
+------------------------------------------------------------------------
+Abaixo será apresentado a proposta do desafio para esse projeto com sugestões pré-definidas, mas que podem ser alteradas no decorrer do desenvolvimento.
 
 ------------------------------------------------------------------------
 
